@@ -1,0 +1,6 @@
+@import "../node_modules/@syncfusion/ej2-material3-theme/styles/treegrid/index.css";
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}

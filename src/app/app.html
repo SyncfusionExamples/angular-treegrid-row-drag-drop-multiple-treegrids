@@ -1,0 +1,118 @@
+<div class="control-section">
+  <div class="e-mastertext">Drag and Drop Rows between multiple TreeGrids</div>
+  <div class="treegrids-container">
+    <div class="treegrid-wrapper">
+      <ejs-treegrid
+        id="TreeGrid"
+        [dataSource]="srcData"
+        [allowRowDragAndDrop]="true"
+        [treeColumnIndex]="1"
+        childMapping="subtasks"
+        [allowPaging]="true"
+        [pageSettings]="pageOptions"
+        [allowSelection]="true"
+        [selectionSettings]="selectionOptions"
+        [rowDropSettings]="srcDropOptions"
+      >
+        <e-columns>
+          <e-column
+            field="taskID"
+            headerText="Task ID"
+            isPrimaryKey="true"
+            textAlign="Right"
+            width="100"
+          ></e-column>
+          <e-column
+            field="taskName"
+            headerText="Task Name"
+            textAlign="Left"
+            width="180"
+          ></e-column>
+          <e-column
+            field="startDate"
+            headerText="Start Date"
+            textAlign="Right"
+            format="yMd"
+            width="110"
+          ></e-column>
+        </e-columns>
+      </ejs-treegrid>
+    </div>
+
+    <div class="treegrid-wrapper">
+      <ejs-treegrid
+        id="DestGrid"
+        [dataSource]="destData"
+        [allowRowDragAndDrop]="true"
+        [treeColumnIndex]="1"
+        childMapping="subtasks"
+        [allowPaging]="true"
+        [pageSettings]="pageOptions"
+        [allowSelection]="true"
+        [selectionSettings]="selectionOptions"
+        [rowDropSettings]="destDropOptions"
+      >
+        <e-columns>
+          <e-column
+            field="taskID"
+            headerText="Task ID"
+            isPrimaryKey="true"
+            textAlign="Right"
+            width="100"
+          ></e-column>
+          <e-column
+            field="taskName"
+            headerText="Task Name"
+            textAlign="Left"
+            width="180"
+          ></e-column>
+          <e-column
+            field="startDate"
+            headerText="Start Date"
+            textAlign="Right"
+            format="yMd"
+            width="110"
+          ></e-column>
+        </e-columns>
+      </ejs-treegrid>
+    </div>
+
+    <div class="treegrid-wrapper">
+      <ejs-treegrid
+        id="ThirdGrid"
+        [dataSource]="thirdData"
+        [allowRowDragAndDrop]="true"
+        [treeColumnIndex]="1"
+        childMapping="subtasks"
+        [allowPaging]="true"
+        [pageSettings]="pageOptions"
+        [allowSelection]="true"
+        [selectionSettings]="selectionOptions"
+        [rowDropSettings]="thirdDropOptions"
+      >
+        <e-columns>
+          <e-column
+            field="taskID"
+            headerText="Task ID"
+            isPrimaryKey="true"
+            textAlign="Right"
+            width="100"
+          ></e-column>
+          <e-column
+            field="taskName"
+            headerText="Task Name"
+            textAlign="Left"
+            width="180"
+          ></e-column>
+          <e-column
+            field="startDate"
+            headerText="Start Date"
+            textAlign="Right"
+            format="yMd"
+            width="110"
+          ></e-column>
+        </e-columns>
+      </ejs-treegrid>
+    </div>
+  </div>
+</div>
